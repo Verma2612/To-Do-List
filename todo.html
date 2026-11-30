@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/To-Do List/todo.css">
+    <link
+  href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+  rel="stylesheet"
+>
+    <title>To-Do List</title>
+</head>
+<body>
+    <div class="container">
+     <div class="stats-container">
+        <div class="details">
+            <h1>Todo App</h1>
+            <p>Keep it up!</p>
+            <div class="progressBar">
+                <div class="progress" id="progress"></div>
+            </div>
+        </div>
+        <div class="stats-number">
+            <p id="number">0 / 0</p>
+        </div>
+     </div>
+
+     <form id="taskForm">
+        <input type="text" id="taskInput" placeholder="Write Your Task" >
+        <button id ="newTask" type="submit">+</button>
+     </form>
+
+     <ul class="task-list" id="taskList" >
+
+     </ul>
+    </div>
+    <script src="./todo.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tsparticles/confetti@4.4.0/tsparticles.confetti.bundle.min.js"></script>
+</body>
+</html>
